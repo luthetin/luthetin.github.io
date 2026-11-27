@@ -28,7 +28,7 @@ geostructure-builder.html  旧地址 → 200 跳转页
 | `/work/code` | 程序：GeoStructure Builder、探索台 |
 | `/work/media` | 自媒体：B 站词牌科普与创作入门 |
 | `/work/knowledge` | 知识谱系：52 门学科、239 条关联的可交互关系图 |
-| `/work/poetry` | 诗歌：《春潋集》25 首、《行吟集》19 首，含序、跋、译文与注释 |
+| `/work/poetry` | 诗歌：《春潋集》25 首、《行吟集》23 首，含序、跋、译文与注释 |
 
 ## 怎么更新内容
 
