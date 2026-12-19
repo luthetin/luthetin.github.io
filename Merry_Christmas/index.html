@@ -808,7 +808,7 @@
     .star-hint { top: 2px; font-size: 10px; }
     .letter { width: 88vw; padding: 28px 24px 26px; }
     .letter h2 { margin-bottom: 22px; }
-    .letter h2.letter-title-long { font-size: clamp(22px, 6.2vw, 27px); }
+    .letter h2.letter-title-long { font-size: clamp(19px, 5.9vw, 26px); letter-spacing: 0.04em; }
     .letter-translation { margin-top: 22px; padding-top: 16px; }
     .letter-translation-text { font-size: 13px; line-height: 1.9; }
     .letter-body p { font-size: 15px; line-height: 2; }
@@ -846,7 +846,7 @@
     .meta-row, .masthead h1, .dek, .hints, .actions { opacity: 1; transform: none; }
   }
 </style>
-<link rel="preload" href="app.js?v=3" as="script">
+<link rel="preload" href="app.js?v=5" as="script">
 </head>
 <body class="intro-active">
 <canvas id="stage" role="img" aria-label="一棵会发光的圣诞树，三条绿色丝带盘旋后，树上亮起彩灯和星星，周围飘着雪。点击彩灯会下起大雪、划过流星，或让圣诞老人的雪橇飞过。"></canvas>
@@ -904,14 +904,14 @@
     <button class="letter-close" id="letterClose" type="button" aria-label="合上信纸">×</button>
     <span class="letter-star" aria-hidden="true">✦</span>
     <p class="letter-kicker">MERRY CHRISTMAS</p>
-    <h2 id="letterTitle" class="letter-title-long">临江仙·祝你圣诞快乐</h2>
+    <h2 id="letterTitle" class="letter-title-long">《临江仙·祝你圣诞快乐》</h2>
     <div class="letter-body poem">
-      <p>雪中街衢升灯火，<br>霓虹装点云杉。<br>又逢冬岁且欣然，<br>叩弦歌圣诞，<br>是日共清欢。</p>
-      <p>年末课业催人怠，<br>不妨忙里偷闲。<br>且将喜乐寄云天，<br>今宵闻讯夜，<br>星汉醉人间</p>
+      <p>雪中街衢升灯火，<br>霓虹装点云杉。<br>又逢冬岁且欣然，<br>抚弦歌圣诞，<br>此夕共清欢。</p>
+      <p>年末课业催人怠，<br>不妨忙里偷闲。<br>且将心意寄云天，<br>今宵闻讯夜，<br>星汉醉人间。</p>
     </div>
     <div class="letter-translation">
       <p class="letter-translation-label">译文</p>
-      <p class="letter-translation-text">雪花铺满了长街，灯火一盏接一盏地亮起，<br>霓虹给云杉戴上一身细碎的光。<br>又到冬天了，我们且欣然——<br>轻轻拨动琴弦，唱一支圣诞的歌，<br>这样的日子，让我们一起欣享清欢。<br>年末的课业催得人倦，<br>不妨，就从忙碌里偷一小段闲。<br>我把满心的喜乐寄给云，<br>今夜，天公收到了信，<br>于是整条星河都醉了，醉意轻轻洒满人间。</p>
+      <p class="letter-translation-text">雪落长街，灯火一盏接一盏地亮起来，<br>霓虹给云杉戴上一身细碎的光。<br>又到冬天了，我们且欣然——<br>轻轻拨动琴弦，唱一支圣诞的歌，<br>今夜，让我们一起，分享这一份清欢。<br>年末的课业催得人倦，<br>不妨，就从忙碌里偷一小段闲。<br>我把这一点心意，托给天上的云，<br>今夜，天公收到了信，<br>于是整条星河都醉了，醉意轻轻洒满人间。</p>
     </div>
     <p class="letter-sign">—— 周新旭</p>
     <button class="letter-close-bottom" id="letterCloseBottom" type="button">合上</button>
@@ -922,6 +922,6 @@
 
 <noscript><div class="noscript">这棵圣诞树需要 JavaScript 才能点亮。<br>请启用 JavaScript 后重新打开。</div></noscript>
 
-<script src="app.js?v=3" defer></script>
+<script src="app.js?v=5" defer></script>
 </body>
 </html>
