@@ -663,6 +663,35 @@
 
   .letter-body.poem p:last-child { margin-bottom: 0; }
 
+  .letter h2.letter-title-long {
+    font-size: clamp(24px, 3.2vw, 32px);
+    letter-spacing: 0.06em;
+  }
+
+  .letter-translation {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(71, 87, 65, 0.22);
+  }
+
+  .letter-translation-label {
+    margin: 0 0 8px;
+    color: rgba(54, 73, 52, 0.52);
+    font-family: var(--mono);
+    font-size: 9px;
+    line-height: 1.4;
+    letter-spacing: 0.22em;
+  }
+
+  .letter-translation-text {
+    margin: 0;
+    color: rgba(32, 54, 42, 0.82);
+    font-family: var(--cn-serif);
+    font-size: clamp(13px, 1.15vw, 14px);
+    line-height: 1.95;
+    letter-spacing: 0.04em;
+  }
+
   .letter-body .letter-question {
     margin-top: 28px;
     color: #2f5a43;
@@ -779,6 +808,9 @@
     .star-hint { top: 2px; font-size: 10px; }
     .letter { width: 88vw; padding: 28px 24px 26px; }
     .letter h2 { margin-bottom: 22px; }
+    .letter h2.letter-title-long { font-size: clamp(22px, 6.2vw, 27px); }
+    .letter-translation { margin-top: 22px; padding-top: 16px; }
+    .letter-translation-text { font-size: 13px; line-height: 1.9; }
     .letter-body p { font-size: 15px; line-height: 2; }
     .letter-body.poem p { margin-bottom: 20px; font-size: 14px; line-height: 1.95; }
     .letter-question { margin-top: 22px !important; }
@@ -872,13 +904,14 @@
     <button class="letter-close" id="letterClose" type="button" aria-label="合上信纸">×</button>
     <span class="letter-star" aria-hidden="true">✦</span>
     <p class="letter-kicker">MERRY CHRISTMAS</p>
-    <h2 id="letterTitle">见字如晤</h2>
+    <h2 id="letterTitle" class="letter-title-long">临江仙·祝你圣诞快乐</h2>
     <div class="letter-body poem">
-      <p>今晚的雪很轻，<br>像被谁剪碎的梦，<br>又撒成细细的白。<br>它不落在别处，<br>只落在你的窗沿，<br>替冬天把一声“晚安”，<br>放在比风还低的地方。</p>
-      <p>驯鹿从雾里经过，<br>铃铛响在很远的地方。<br>它回头看了一眼，<br>像在确认<br>那个睫毛上别着星星的人，<br>今晚有没有好好做梦。</p>
-      <p>我把想说的话<br>叠成一只小小的长袜，<br>挂在月亮旁边。<br>里面装着一杯热牛奶、<br>一块会脸红的姜饼，<br>和一小块<br>正在融化的春天。</p>
-      <p>愿十二月的风<br>待你像待新雪：<br>轻轻经过，<br>从不惊扰。<br>愿你的愿望<br>落到掌心时<br>不必握紧，<br>也已经拥有。</p>
-      <p>圣诞快乐。<br>愿今夜的钟声<br>替你敲开<br>每一扇温柔的窗；<br>愿你在梦里<br>收到一场<br>刚刚好的雪。</p>
+      <p>雪中街衢升灯火，<br>霓虹装点云杉。<br>又逢冬岁且欣然，<br>叩弦歌圣诞，<br>是日共清欢。</p>
+      <p>年末课业催人怠，<br>不妨忙里偷闲。<br>且将喜乐寄云天，<br>今宵闻讯夜，<br>星汉醉人间</p>
+    </div>
+    <div class="letter-translation">
+      <p class="letter-translation-label">译文</p>
+      <p class="letter-translation-text">雪花铺满了长街，灯火一盏接一盏地亮起，<br>霓虹给云杉戴上一身细碎的光。<br>又到冬天了，我们且欣然——<br>轻轻拨动琴弦，唱一支圣诞的歌，<br>这样的日子，让我们一起欣享清欢。<br>年末的课业催得人倦，<br>不妨，就从忙碌里偷一小段闲。<br>我把满心的喜乐寄给云，<br>今夜，天公收到了信，<br>于是整条星河都醉了，醉意轻轻洒满人间。</p>
     </div>
     <p class="letter-sign">—— 周新旭</p>
     <button class="letter-close-bottom" id="letterCloseBottom" type="button">合上</button>
